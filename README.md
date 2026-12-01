@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 > I made this to hook into Foundry VTT for a final boss battle. We had a lot of fun, and I got to roll a LOT of virtual dice.
 
 # The Hundred Handed One
